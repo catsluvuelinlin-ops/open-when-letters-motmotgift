@@ -210,13 +210,13 @@
     }
 
     .envelope {
-      width: 250px;
+      width: 150px;
 
       justify-self: center;
     }
 
     .envelope img {
-      width: 250px;
+      width: 150px;
       height: 115px;
     }
 
@@ -230,7 +230,7 @@
     /* LETTER */
 
     .letter-page {
-      padding: 30px 15px;
+      padding: 60px 30px;
     }
 
     .letter-container {
